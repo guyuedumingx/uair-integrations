@@ -1,0 +1,26 @@
+{
+  "name": "uair-integrations-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "clean": "find packages -name dist -type d -prune -exec rm -rf {} + && find packages -name '*.tsbuildinfo' -type f -delete",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run build"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/guyuedumingx/uair-integrations.git"
+  }
+}

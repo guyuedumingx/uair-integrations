@@ -1,0 +1,32 @@
+{
+  "name": "@uair/agent-codex",
+  "version": "0.1.0",
+  "description": "OpenAI Codex app-server adapter for the UAIR external Agent boundary.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "@uair/agent": "^0.67.0"
+  },
+  "devDependencies": {
+    "@uair/agent": "^0.67.0"
+  },
+  "engines": {"node": ">=22"},
+  "publishConfig": {"access": "public"},
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/guyuedumingx/uair-integrations.git",
+    "directory": "packages/agent-codex"
+  }
+}
